@@ -3,11 +3,7 @@
 name: Release
 
 # Triggers on every tag.
-on:
-  push:
-    tags:
-      - 'v*'
-
+on: workflow_dispatch
 jobs:
   goreleaser:
     runs-on: ubuntu-latest
